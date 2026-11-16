@@ -103,8 +103,7 @@ function disegnaPaginaFiume(riga){
   disegnaPaesi(paesi, colore, 370);
 }
 
-//la linea tratteggiata è lunga come il Nilo (è il fiume più lungo)
-//la linea colorata è in proporzione alla lunghezza del fiume
+//la linea tratteggiata è lunga come il Nilo (è il fiume più lungo) e la linea colorata è in proporzione alla lunghezza del fiume
 function disegnaLunghezza(lunghezza, colore, y){
   let x = 30;
   let larghezzaMax = width - 60;
@@ -204,7 +203,7 @@ function disegnaPaesi(paesi, colore, y){
     //controllo se il mouse è sopra il glifo
     let sopra = dist(mouseX, mouseY, gx, gy) < raggio;
 
-    //pallino con moushover si modifica
+    //pallino con hover si modifica
     fill(colore);
     if(sopra){
       stroke("#1E2A38");

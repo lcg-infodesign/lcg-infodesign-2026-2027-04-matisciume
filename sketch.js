@@ -18,10 +18,9 @@ let spazioLegenda = 220; // spazio a sinistra per la legenda
 let rigaHover = -1;
 
 async function setup() {
+  createCanvas(windowWidth, windowHeight);
   //carico i dati
   myTable = await loadTable("assets/rivers_world - Data.csv", ",", "header")
-
-  createCanvas(windowWidth, windowHeight);
 
   for(let numRiga = 0; numRiga < myTable.getRowCount(); numRiga++){
     //carico portata e area del bacino
